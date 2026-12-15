@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kiany Morales — Portafolio</title>
-<meta name="claude:search" content="Portafolio personal de una creadora de contenido que postula a un puesto de asistente de marketing. Muestra tres videos con su objetivo, público, rol y resultados, una sección sobre ella, herramientas y contacto. Estilo minimalista y femenino en blanco perla, beige y rosa palo, con letras redondas y detalles en cursiva.">
+<meta name="claude:search" content="Portafolio personal de una creadora de contenido que postula a un puesto de asistente de marketing. Muestra tres videos con su objetivo, público, rol y resultados, una sección sobre ella, herramientas y contacto. Estilo minimalista y femenino en blanco perla, beige y rosa palo, con letras redondas, detalles en cursiva e ilustraciones de objetos sonrientes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Allura&family=Quicksand:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -30,6 +30,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 nav .script{font-size:clamp(26px,4vw,34px);white-space:nowrap;text-decoration:none;line-height:1}
 nav ul{display:flex;gap:clamp(14px,3vw,30px);list-style:none;margin:0;padding:0;font:600 15px Quicksand}
 nav ul a{text-decoration:none;padding:10px 0}
+nav li{white-space:nowrap}
+@media(max-width:480px){nav ul{gap:12px;font-size:14px}}
 nav ul a:hover,nav ul a:focus-visible{color:var(--acc)}
 </style>
 <nav><div class="wrap"><a class="script" href="#">Kiany Morales</a><ul><li><a href="#trabajos">Trabajos</a></li><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#contacto">Contacto</a></li></ul></div></nav>
@@ -55,9 +57,12 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--acc)}
 .s1{left:0;top:8%;width:56%;aspect-ratio:16/9;background:linear-gradient(135deg,#efe2d2,#d9c3ab)}
 .s2{left:12%;bottom:2%;width:56%;aspect-ratio:16/9;background:linear-gradient(135deg,#e8d6dd,#c9aebb)}
 .s3{right:2%;top:0;width:34%;aspect-ratio:9/16;border-radius:30px;background:linear-gradient(165deg,#f8e3df,#e9b9b7)}
+.ill{display:block;height:auto}
+.hp{position:absolute;left:-7%;bottom:-10%;width:34%;z-index:2}
+.s2 span{left:auto;right:14px}
 .tag{position:absolute;right:0;bottom:8%;background:var(--card);color:var(--ink);font:700 14px Quicksand;padding:10px 16px;border-radius:999px;box-shadow:0 10px 24px rgba(120,80,70,.14)}
 .tag b{color:var(--acc)}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:440px}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:440px}.tag{bottom:-7%}.s2 span{right:auto;left:40%}}
 </style>
 <header class="hero"><div class="wrap">
   <div>
@@ -71,12 +76,15 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--acc)}
     <div class="scr s1"><i></i><span>práctica</span></div>
     <div class="scr s2"><i></i><span>lucid</span></div>
     <div class="scr s3"><i></i><span>difusión</span></div>
+    <svg class="ill hp" viewBox="0 0 200 200" role="img" aria-label="Celular sonriente grabando"><g fill="none" stroke="#4a3833" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path fill="#e9a9ab" stroke-width="3.5" d="M38 44 Q40.52 55.48 52 58 Q40.52 60.52 38 72 Q35.48 60.52 24 58 Q35.48 55.48 38 44Z"/><path fill="#efe2d2" stroke-width="3.5" d="M164 140 Q165.8 148.2 174 150 Q165.8 151.8 164 160 Q162.2 151.8 154 150 Q162.2 148.2 164 140Z"/><circle cx="162" cy="48" r="4" fill="#e9a9ab" stroke="none"/><circle cx="36" cy="150" r="3.5" fill="#efe2d2" stroke="none"/><g transform="rotate(-8 100 100)"><rect x="62" y="35" width="76" height="130" rx="16" fill="#fcf9f5"/><rect x="72" y="50" width="56" height="98" rx="8" fill="#f4dcd8" stroke="none"/><path d="M92 43 H108" stroke-width="4"/><circle cx="120" cy="61" r="5" fill="#d9727d" stroke="none"/><g stroke="none"><circle cx="89" cy="92" r="4.5" fill="#4a3833"/><circle cx="111" cy="92" r="4.5" fill="#4a3833"/><ellipse cx="79" cy="101" rx="6.5" ry="4" fill="#e9a9ab"/><ellipse cx="121" cy="101" rx="6.5" ry="4" fill="#e9a9ab"/></g><path d="M91 103 Q100 112 109 103" stroke-width="4"/></g></g></svg>
     <div class="tag"><b>40 clics</b> de 354 vistas</div>
   </div>
 </div></header>
 
 <style>
 .head{margin-bottom:40px}
+.row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.hc{width:clamp(90px,14vw,140px);flex:none}
 .head .script{font-size:40px;line-height:1;display:block}
 .head p{color:var(--mute);max-width:58ch;margin:12px 0 0}
 .feat{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);background:var(--card);border:1px solid var(--line);border-radius:32px;padding:clamp(20px,3vw,36px);margin-bottom:28px}
@@ -104,11 +112,11 @@ dd{margin:0;color:var(--mute)}
 @media(max-width:480px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:8px}}
 </style>
 <section id="trabajos"><div class="wrap">
-  <div class="head">
+  <div class="head row"><div>
     <span class="script">mis trabajos</span>
     <h2>Videos hechos de principio a fin</h2>
     <p>En los tres hice todo el proceso: idea, guion, grabación y edición en CapCut.</p>
-  </div>
+  </div><svg class="ill hc" viewBox="0 0 200 200" role="img" aria-label="Claqueta de cine sonriente"><g fill="none" stroke="#4a3833" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="45" y="82" width="110" height="85" rx="12" fill="#efe2d2"/><path d="M45 102 H155"/><g transform="rotate(-12 45 78)"><path fill="#e9a9ab" stroke="none" d="M62 54 L78 54 L68 76 L52 76Z M94 54 L110 54 L100 76 L84 76Z M126 54 L142 54 L132 76 L116 76Z"/><rect x="45" y="54" width="110" height="22" rx="6"/></g><circle cx="49" cy="79" r="5" fill="#4a3833" stroke="none"/><g stroke="none"><circle cx="88" cy="128" r="4.5" fill="#4a3833"/><circle cx="112" cy="128" r="4.5" fill="#4a3833"/><ellipse cx="78" cy="137" rx="6.5" ry="4" fill="#e9a9ab"/><ellipse cx="122" cy="137" rx="6.5" ry="4" fill="#e9a9ab"/></g><path d="M91 139 Q100 148 109 139" stroke-width="4"/><path fill="#f4dcd8" stroke-width="3.5" d="M170 50 Q171.8 58.2 180 60 Q171.8 61.8 170 70 Q168.2 61.8 160 60 Q168.2 58.2 170 50Z"/></g></svg></div>
 
   <article class="feat">
     <a class="poster" href="https://youtube.com/shorts/z_wg3I30DLI" target="_blank" rel="noopener">
@@ -172,6 +180,7 @@ dd{margin:0;color:var(--mute)}
 #sobre-mi{background:var(--beige)}
 #sobre-mi .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
 #sobre-mi p{max-width:58ch}
+.hb{width:clamp(110px,16vw,150px);margin:0 0 18px}
 .tools h3{font-size:20px;margin:0 0 14px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0 0 28px;padding:0}
 .chips li{background:var(--card);border-radius:999px;padding:8px 18px;font:600 15px Quicksand}
@@ -187,6 +196,7 @@ dd{margin:0;color:var(--mute)}
     <p style="color:var(--ink)">Por eso combino las dos cosas: creo el contenido y después reviso los números para saber qué funcionó.</p>
   </div>
   <div class="tools">
+    <svg class="ill hb" viewBox="0 0 200 200" role="img" aria-label="Bolsa de mercado sonriente con candado"><g fill="none" stroke="#4a3833" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M70 80 Q60 52 80 40 Q88 62 80 80Z" fill="#cfdcc4" stroke-width="4"/><rect x="112" y="32" width="18" height="60" rx="9" fill="#efe2d2" transform="rotate(18 121 62)" stroke-width="4"/><path d="M55 78 L145 78 L137 168 Q136 176 128 176 L72 176 Q64 176 63 168Z" fill="#f4dcd8"/><path d="M80 78 Q80 50 100 50 Q120 50 120 78"/><g stroke="none"><circle cx="87" cy="112" r="4.5" fill="#4a3833"/><circle cx="109" cy="112" r="4.5" fill="#4a3833"/><ellipse cx="77" cy="121" rx="6.5" ry="4" fill="#e9a9ab"/><ellipse cx="119" cy="121" rx="6.5" ry="4" fill="#e9a9ab"/></g><path d="M89 123 Q98 132 107 123" stroke-width="4"/><path d="M128 142 V134 Q128 124 138 124 Q148 124 148 134 V142" stroke-width="4"/><rect x="121" y="140" width="34" height="27" rx="6" fill="#fcf9f5" stroke-width="4"/><circle cx="138" cy="151" r="3.5" fill="#4a3833" stroke="none"/><path d="M138 153 V159" stroke-width="3"/></g></svg>
     <h3>Lo que hago</h3>
     <ul class="chips"><li>Guion</li><li>Presentación frente a cámara</li><li>Grabación</li><li>Edición en CapCut</li><li>Publicación y métricas en Instagram</li><li>HTML y GitHub</li></ul>
     <h3>En aprendizaje</h3>
@@ -196,12 +206,14 @@ dd{margin:0;color:var(--mute)}
 
 <style>
 #contacto{text-align:center;background:linear-gradient(180deg,var(--bg),var(--rosa))}
+.he{width:clamp(100px,14vw,130px);margin:0 auto 6px}
 #contacto .script{font-size:clamp(52px,8vw,84px);line-height:1;display:block}
 #contacto p{margin:14px auto 26px;max-width:44ch;color:var(--mute)}
 #contacto .mail{display:inline-block;font:700 clamp(20px,3.6vw,30px) Quicksand;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:8px;overflow-wrap:anywhere}
 footer{background:var(--rosa);color:var(--mute);font:600 14px Quicksand;padding:0 0 28px;text-align:center}
 </style>
 <section id="contacto"><div class="wrap">
+  <svg class="ill he" viewBox="0 0 200 200" role="img" aria-label="Sobre de correo sonriente con corazón"><g fill="none" stroke="#4a3833" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="40" y="52" width="120" height="100" rx="12" fill="#fcf9f5"/><path d="M45 58 L100 96 L155 58"/><path fill="#e9a9ab" stroke-width="4" d="M100 108 C82 96 85 80 94 82 Q99 83 100 89 Q101 83 106 82 C115 80 118 96 100 108Z"/><g stroke="none"><circle cx="86" cy="124" r="4.5" fill="#4a3833"/><circle cx="114" cy="124" r="4.5" fill="#4a3833"/><ellipse cx="76" cy="133" rx="6.5" ry="4" fill="#e9a9ab"/><ellipse cx="124" cy="133" rx="6.5" ry="4" fill="#e9a9ab"/></g><path d="M91 135 Q100 144 109 135" stroke-width="4"/><path fill="#e9a9ab" stroke-width="3.5" d="M168 34 Q169.8 42.2 178 44 Q169.8 45.8 168 54 Q166.2 45.8 158 44 Q166.2 42.2 168 34Z"/><circle cx="30" cy="66" r="4" fill="#efe2d2" stroke="none"/></g></svg>
   <span class="script">hablemos</span>
   <p>Busco sumarme a un equipo de marketing como asistente y creadora de contenido.</p>
   <a class="mail" href="mailto:kianymorales13@gmail.com">kianymorales13@gmail.com</a>
