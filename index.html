@@ -34,7 +34,7 @@ nav li{white-space:nowrap}
 @media(max-width:560px){nav .wrap{height:auto;flex-direction:column;gap:0;padding-top:8px;padding-bottom:2px}nav ul{gap:14px;font-size:14px}}
 nav ul a:hover,nav ul a:focus-visible{color:var(--acc)}
 </style>
-<nav><div class="wrap"><a class="script" href="#">Kiany Morales</a><ul><li><a href="#trabajos">Trabajos</a></li><li><a href="#propuestas">Propuestas</a></li><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#contacto">Contacto</a></li></ul></div></nav>
+<nav><div class="wrap"><a class="script" href="#">Kiany Morales</a><ul><li><a href="#trabajos">Trabajos</a></li><li><a href="#propuestas">Diseños</a></li><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#contacto">Contacto</a></li></ul></div></nav>
 
 <style>
 .hero{background:linear-gradient(180deg,var(--rosa),var(--bg));padding:clamp(40px,7vw,88px) 0 clamp(56px,8vw,96px)}
@@ -180,41 +180,39 @@ dd{margin:0;color:var(--mute)}
 #propuestas{padding-top:0}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .post{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:14px 14px 22px;display:flex;flex-direction:column;gap:12px}
-.post img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px;background:var(--beige)}
+.post img,.post video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;background:var(--beige)}
 .post h3{font-size:21px;padding:0 6px}
 .post p{margin:0;padding:0 6px;color:var(--mute);font-size:15px}
 .post .kind{padding:0 6px;margin:0}
-.note{font-size:14px;color:var(--mute);margin:18px 0 0}
 @media(max-width:900px){.trio{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:600px){.trio{grid-template-columns:1fr}}
 </style>
 <section id="propuestas"><div class="wrap">
   <div class="head">
-    <span class="script">propuestas</span>
-    <h2>Ideas de contenido para Avenida 10</h2>
-    <p>Tres posts que propongo para sus redes, inspirados en su estilo: colores vivos, personajes amigables y precios claros.</p>
+    <span class="script">diseño</span>
+    <h2>Diseños para redes sociales</h2>
+    <p>Piezas que diseñé para Any Pink Beauty, una tienda de productos de belleza y accesorios.</p>
   </div>
   <div class="trio">
     <article class="post">
-      <img src="img/post-frutas.jpg" alt="Post de oferta Martes de Frescura con banano y tomate" loading="lazy">
-      <p class="kind">Oferta semanal</p>
-      <h3>Martes de Frescura</h3>
-      <p>Un día fijo de ofertas en frutas y verduras crea el hábito de volver cada semana.</p>
+      <img src="img/apb-horario.jpg" alt="Post de horario navideño de Any Pink Beauty con un muñeco de nieve" loading="lazy">
+      <p class="kind">Post informativo</p>
+      <h3>Horario navideño</h3>
+      <p>Comunica el horario especial de diciembre de forma clara y festiva: los días y las horas en tarjetas fáciles de leer, con un muñeco de nieve y bastones de caramelo.</p>
     </article>
     <article class="post">
-      <img src="img/post-tamales.jpg" alt="Post navideño con una abuelita envolviendo tamales" loading="lazy">
-      <p class="kind">Fecha especial</p>
-      <h3>Temporada de tamales</h3>
-      <p>Conecta con la tradición de la tamaleada y presenta al súper como el lugar donde se consiguen todos los ingredientes.</p>
+      <img src="img/apb-sorteo.jpg" alt="Post del sorteo navideño Santa toca tu puerta con productos de belleza" loading="lazy">
+      <p class="kind">Sorteo</p>
+      <h3>Santa toca tu puerta</h3>
+      <p>Anuncia el gran sorteo navideño mostrando todos los premios a la vista, para que en un segundo se entienda lo que se puede ganar.</p>
     </article>
     <article class="post">
-      <img src="img/post-carrito.jpg" alt="Post interactivo: qué no puede faltar en tu carrito" loading="lazy">
-      <p class="kind">Post interactivo</p>
-      <h3>¿Qué no puede faltar en tu carrito?</h3>
-      <p>Una pregunta fácil de responder con una letra, pensada para generar comentarios y más alcance.</p>
+      <video src="img/apb-video.mp4" poster="img/apb-video.jpg" autoplay muted loop playsinline aria-label="Video corto: termos que caen en un carrito de compras"></video>
+      <p class="kind">Video corto animado</p>
+      <h3>¿Por qué una?</h3>
+      <p>Los termos caen en un carrito de compras y el video cierra con una pregunta, "¿cuál es tu favorito?", para invitar a comentar.</p>
     </article>
   </div>
-  <p class="note">Propuestas personales hechas en Canva; no son publicaciones oficiales de Avenida 10. Los precios son de ejemplo.</p>
 </div></section>
 
 <style>
